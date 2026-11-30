@@ -7,16 +7,15 @@
 """
 
 import base64
-import logging
 import os
 import random
 from datetime import datetime
 from typing import Dict, List, Optional
 from zoneinfo import ZoneInfo
 
-from ..utils.time_utils import format_commit_datetime
+from astrbot.api import logger
 
-logger = logging.getLogger("github_monitor.image_render")
+from ..utils.time_utils import format_commit_datetime
 
 JPEG_MAGIC = b"\xff\xd8"
 JPEG_TRAILER = b"\xff\xd9"

@@ -2,6 +2,22 @@
 
 所有 noteworthy 的插件更新都会记录在此文件中。
 
+## \[1.6.2] - 2026-11-30
+
+### Fixed
+
+- 插件日志统一改为从 `astrbot.api` 导入 `logger`，移除 `services/template_manager.py` 与 `services/image_render_service.py` 中内置 `logging` 模块的用法，修复插件市场上架审核未通过的问题
+
+### Changed
+
+- GitHub API 请求启用 SSL 证书校验（`verify=True`），不再禁用 TLS 校验
+
+## \[1.6.1] - 2026-10-28
+
+### Changed
+
+- 调整提交通知中「变更统计」行与提交信息行的展示顺序，避免统计信息被多行提交正文遮挡
+
 ## \[1.6.0] - 2026-10-27
 
 ### Added

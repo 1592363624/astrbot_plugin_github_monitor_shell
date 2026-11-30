@@ -1,6 +1,6 @@
 """commit 卡片模板管理：内置主题 + 数据目录自定义模板。
 
-本模块不依赖 astrbot，可独立测试。
+模板解析逻辑不依赖框架的其他组件，可独立测试；日志统一使用 AstrBot logger。
 
 模板解析优先级：
 1. 自定义目录 ``<数据目录>/templates/<名称>.html``
@@ -8,11 +8,10 @@
 3. 回退到 DEFAULT_THEME
 """
 
-import logging
 import os
 from typing import Dict, List, Optional, Tuple
 
-logger = logging.getLogger("github_monitor.templates")
+from astrbot.api import logger
 
 DEFAULT_THEME = "terminal"
 BUILTIN_TEMPLATE_FILE = "commit_card.html"

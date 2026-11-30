@@ -34,10 +34,10 @@ class GitHubService:
 
             logger.info(f"正在获取最新commit信息: {url}")
 
-            # 使用内置证书和禁用SSL验证
+            # 启用 SSL 证书校验
             async with httpx.AsyncClient(
                     timeout=30.0,
-                    verify=False
+                    verify=True
             ) as client:
                 response = await client.get(url, headers=self.headers)
 
@@ -92,10 +92,10 @@ class GitHubService:
 
             logger.info(f"正在获取commit历史信息: {url}")
 
-            # 使用内置证书和禁用SSL验证
+            # 启用 SSL 证书校验
             async with httpx.AsyncClient(
                     timeout=30.0,
-                    verify=False
+                    verify=True
             ) as client:
                 response = await client.get(url, headers=self.headers, params=params)
 
@@ -163,7 +163,7 @@ class GitHubService:
 
             async with httpx.AsyncClient(
                     timeout=30.0,
-                    verify=False
+                    verify=True
             ) as client:
                 response = await client.get(url, headers=self.headers)
 
@@ -215,10 +215,10 @@ class GitHubService:
 
             logger.info(f"正在获取仓库信息: {url}")
 
-            # 使用内置证书和禁用SSL验证
+            # 启用 SSL 证书校验
             async with httpx.AsyncClient(
                     timeout=30.0,
-                    verify=False
+                    verify=True
             ) as client:
                 response = await client.get(url, headers=self.headers)
 
@@ -253,7 +253,7 @@ class GitHubService:
 
             async with httpx.AsyncClient(
                     timeout=30.0,
-                    verify=False
+                    verify=True
             ) as client:
                 response = await client.get(url, headers=self.headers, params=params)
 
@@ -301,7 +301,7 @@ class GitHubService:
 
             async with httpx.AsyncClient(
                     timeout=30.0,
-                    verify=False
+                    verify=True
             ) as client:
                 response = await client.get(url, headers=self.headers, params=params)
 
@@ -339,7 +339,7 @@ class GitHubService:
 
             async with httpx.AsyncClient(
                     timeout=30.0,
-                    verify=False
+                    verify=True
             ) as client:
                 response = await client.get(url, headers=self.headers)
 
@@ -378,7 +378,7 @@ class GitHubService:
 
             async with httpx.AsyncClient(
                     timeout=30.0,
-                    verify=False
+                    verify=True
             ) as client:
                 response = await client.get(url, headers=self.headers, params=params)
 
